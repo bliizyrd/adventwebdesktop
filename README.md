@@ -9,4 +9,4 @@ Simply visit [myawesomeperson](https://bliizyrd.github.io/adventwebdesktop/) in 
 Boom! No installation or additional steps are required.
 
 ## Screenshot
-(<img width="1637" height="890" alt="image" src="https://github.com/user-attachments/assets/07bf3df5-10d8-490d-a8af-02a5c2ce2db5" />
+<img width="1637" height="890" alt="image" src="https://github.com/user-attachments/assets/07bf3df5-10d8-490d-a8af-02a5c2ce2db5" />
